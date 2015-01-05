@@ -4,3 +4,5 @@
 * Consommer le premier mot : comment arriver au fold, JavaScript, Randori 
 * Consommer le premier mot : comment arriver au fold, Haskell, Randori 
 * Dessiner une fougère récursive, CoffeeScript, Randori 
+
+Le code produit ce soir là: commit 9b6e993bb6b88bd27ef948f93cb7c1747f30b988
