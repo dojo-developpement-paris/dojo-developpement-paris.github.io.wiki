@@ -27,7 +27,7 @@ Les [[principes du dojo développement|Principes-du-Dojo-Développement]] vous a
 
 # Kata préparé
 
-* Un présentateur démontre comment résoudre le défi en partant de zéro, en utilisant le [[TDD|TDD]] et des [[petits pas|Petits-Pas]].
+* Un présentateur démontre comment résoudre le défi en partant de zéro, en utilisant le [[TDD|Test-driven-development]] et des [[petits pas|Petits-pas]].
 * Chaque pas doit faire sens pour tous les participants.
 * Les participants n'interrompent que s'ils ne comprennent pas ce qu'il se passe
 
@@ -35,5 +35,5 @@ Les [[principes du dojo développement|Principes-du-Dojo-Développement]] vous a
 
 * Le défi est résolu par le binôme au clavier (pilote et copilote).
 * Chacun est invité à aider.
-* Chaque binôme dispose d'une petite timebox (5 à 7 minutes) pour avancer, en utilisant le [[TDD|TDD]] et des [[petits pas|Petits-Pas]].
+* Chaque binôme dispose d'une petite timebox (5 à 7 minutes) pour avancer, en utilisant le [[TDD|Test-driven-development]] et des [[petits pas|Petits-pas]].
 * À la fin de la timebox, le pilote retourne dans l'assistance, le copilote devient pilote et un des membres de l'assistance devient copilote.
