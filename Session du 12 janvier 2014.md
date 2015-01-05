@@ -1,7 +1,13 @@
-Heure 18:30
-Lieu OCTO
+* Heure 18:30
+* Lieu OCTO
 
-Présents :
+# Présents
 * Christophe Thibaut
 * Frederic Merizen
 * 
+
+# La dernière fois
+
+# Choix du sujet
+
+# Le code produit ce soir là
