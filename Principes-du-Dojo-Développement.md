@@ -1,25 +1,33 @@
-(extracted from the Laurent Bossavit's Blog: bossavit.com/dojo/archives/2005_02.html)
-The First Rule
+(d'après le blog de Laurent Bossavit)
 
-One important rule about the Dojo is : At the Dojo one can't discuss a form without code, and one can't show code without tests. It is a design training place, where it is acknowledged that "the code is the design" and that code without tests simply doesn't exist.
-Finding a Master
+# Première règle
 
-The master can't be a master of every forms. I feel quite at ease with recursive functions and list processing e.g. but I think I don't know how to create even a simple web app. Fortunately, while it's the first time they really deal with "tail-recursion" some practionners here have done professional web apps for years !
-Come Without Your Relics
+Une règle importante du Dojo est : au Dojo, on ne discute pas de forme sans code, et on ne montre pas de code sans tests. C'est un lieu d'entraînement au design, où il est reconnu que "le code est le design", et que le code sans tests n'existe tout simplement pas.
 
-Of course, you know how to do it. You know how and why this code is better than that one. You've done it already. The point is to do it right now, explain it to us, and share what you learned.
-Learning Again
+# Trouver un maître
 
-In order to learn again something, we just have to forget it. But it's not easy to forget something when you're alone. It's easier when we give our full attention to someone who just tries to learn it for the first time. We can learn from others mistakes as well as from ours if we listen carefully.
-Slow Down
+Le maître ne peut pas être maître de toutes les formes. Par exemple, je suis très à l'aise avec les fonctions récursives et le traitement de listes mais je ne saurais pas écrire même la plus modeste application web. Heureusement, et bien que ce soit la première fois qu'ils entendent parler de "récursivité terminale", certains praticiens ici présents font des applications web professionnelles depuis des années !
 
-Learning something should force you to slow down. You can go faster because you learned some tricks, but you cannot go faster and learn at the same time. It's OK, we're not in a hurry. We could do that for years. Some of us certainly will. What kind of deadline will we miss if we spend four more weeks on this subject rather than on four different subjects ? More precisely, when we reach the next plateau, is it because we went through the previous one, or is it just because we were flying over it ?
-Throwing Yourself In
+# Venir sans ses reliques
 
-At some time someone begins to master a subject and wants to approach another one. Those threatened by boredom should throw themselves first into a presentation. The goal is to get back to a good motivation level, ie. an acceptable level of difficulty.
-Subjecting To A Master
+Bien entendu que tu sais comment faire. Tu sais comment et pourquoi ce code ci est meilleur que ce code là. Tu l'as déjà fait. Mais il s'agit de le faire pile maintenant, de nous l'expliquer, et de nous partager ce que tu as appris.
 
-If it seems difficult to you, look for other practitionners who can judge your code and could easily show something new about it to you. Ask again until the matter contains absolutely no more difficulty to you.
-Mastering A Subject
+# Réapprendre
 
-If it seems easy to you, to explain it to other who find it difficult. Explain it again as long as they find it difficult.
+Pour réapprendre quelque chose, il nous faut l'oublier. Mais ce n'est pas facile d'oublier quelque chose quand on est seul. C'est plus facile quand nous donnons notre pleine attention à quelqu'un qui est en train d'essayer de l'appendre pour la première fois. Nous pouvons apprendre des erreurs des autres aussi bien que des nôtres si nous écoutons avec attention.
+
+# Ralentir
+
+Le fait d'apprendre quelque chose devrait nous forcer à ralentir. Nous pourrions aller plus vite grâce aux astuces que nous connaissons, mais nous ne pouvons pas à la fois aller plus vite et apprendre. Ce n'est pas grave, nous ne sommes pas pressés. Nous pourrions faire cela pendant des années. Certains d'entre nous le feront sans doute. Quelle date buttoir raterons-nous si nous passons quatre semaines de plus sur ce sujet plutôt que quatre sujets différents ? Plus précisément, quand nous atteindrons le prochain plateau, est-ce que ce sera parce nous aurons traversé le précédent, ou parce-que nous l'avons survolé ?
+
+# Se lancer
+
+Arrive un temps où quelqu'un commence à maîtriser un sujet et veut se lancer dans autre chose. Ceux que l'ennui menace devraient être les premiers à se lancer dans une présentation. L'objectif est de retrouver un bon niveau de motivation, c.-à-d. un niveau de difficulté acceptable.
+
+# S'en remettre à un maître
+
+Si ça vous paraît difficile, cherchez d'autres praticiens qui pourront juger votre code et qui pourraient facilement vous montrer quelque chose de nouveau à son propos. Redemandez jusqu'à ce que le sujet ne pas absolument plus problème pour vous.
+
+# Maîtriser un sujet
+
+Si quelque chose vous paraît facile, expliquez-le à d'autres qui cela paraît difficile. Réexpliquez tant que cela leur paraît difficile.
