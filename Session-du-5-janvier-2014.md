@@ -1,6 +1,6 @@
 * Explorer le pattern repository, Javascript, Randori 
 * Explorer le pattern repository, Objective C, Randori 
-* LAGS : explorer la force du fold, Haskell, Kata <- Sujet retenu
+** LAGS : explorer la force du fold, Haskell, Kata <- Sujet retenu
 * Consommer le premier mot : comment arriver au fold, JavaScript, Randori 
 * Consommer le premier mot : comment arriver au fold, Haskell, Randori 
 * Dessiner une fougère récursive, CoffeeScript, Randori 
