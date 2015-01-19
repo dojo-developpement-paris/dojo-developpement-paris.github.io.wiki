@@ -18,7 +18,7 @@
 * Calculatrice 4 fonctions avec parenthèses, scala, randori
 * Kata Potter, JavaScript, randori - 
 * OCR chèques, JavaScript, randori
-* *KataBowling en Haskell avec un fold, kata*
+* **KataBowling en Haskell avec un fold, kata**
 * KataBowling en Forth, kata
 
 
