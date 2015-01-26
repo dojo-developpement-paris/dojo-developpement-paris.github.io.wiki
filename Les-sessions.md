@@ -1,4 +1,4 @@
-* [[Session du 2 fevrier 2015|Session-du-2-fevrier-2015]]
+* [[Session du 2 février 2015|Session-du-2-février-2015]]
 * [[Session du 26 janvier 2015|Session-du-26-janvier-2015]] Fractales en Python avec turtle
 * [[Session du 19 janvier 2015|Session-du-19-janvier-2015]] Bowling en Haskell avec fold
 * [[Session du 12 janvier 2015|Session-du-12-janvier-2015]] Fougère en javascript
