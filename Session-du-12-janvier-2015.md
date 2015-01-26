@@ -20,4 +20,4 @@
 * bowling en Forth, randori
 
 # Le code produit ce soir là
-[8297fbb4a6b5b44d0b3f2cbd5fad45049c20f41a](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io/tree/8297fbb4a6b5b44d0b3f2cbd5fad45049c20f41a)
+Commit [8297fbb4a6b5b44d0b3f2cbd5fad45049c20f41a](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io/tree/8297fbb4a6b5b44d0b3f2cbd5fad45049c20f41a)
