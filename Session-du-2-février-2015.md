@@ -26,4 +26,4 @@
 * **randori, des fractals avec un l-system, python**
 
 # Le code produit ce soir là
-Commit [xxx](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io/tree/xxx)
+Commit [10f26e1181931ddf84c47b9b07025b236b904be3](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io/tree/10f26e1181931ddf84c47b9b07025b236b904be3)
