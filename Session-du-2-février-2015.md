@@ -24,7 +24,7 @@
 * kata bowling, clojure, reduce, top down
 * kata bowling, assembleur 6502
 * randori, des fractals avec un l-system, python
-* *randori exploratoire, spécifier par des tests le footer toujours en bas de viewport et en fin de texte, css *
+* ** randori exploratoire, spécifier par des tests le footer toujours en bas de viewport et en fin de texte, css **
 
 
 # Le code produit ce soir là
