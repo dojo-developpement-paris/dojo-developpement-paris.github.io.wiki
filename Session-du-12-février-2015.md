@@ -18,8 +18,7 @@
 **instructions d'animation :** *vote : si N sujets, alors chacun a N+1 points à répartir*
 
 # Le code produit ce soir là
-**instructions d'animation :** *committer le code sur cette branche*
-
+**instructions d'animation :** *committer le code sur cette branche:*
 https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io/tree/2015-02-12
 
 **instructions d'animation :** * reporter le hash du commit à la place de xxx1xxx et xxx2xxx.
