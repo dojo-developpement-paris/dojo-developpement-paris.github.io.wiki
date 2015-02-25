@@ -1,16 +1,17 @@
-Etaient présent ce soir là:
-Olivier Galy
-Loïc Girault
-Michel Belleville
-Christophe Thibaut
-Xavier Detant
-Thomas Liennard
-Gabriel Kaam
-Frédéric Merizen
-Prochain dojo:
+#Prochain dojo:
 Jeudi 26/02/15
 
-Rétrospective de la dernière session
+#Etaient présent ce soir là: 
+* Olivier Galy
+* Loïc Girault
+* Michel Belleville
+* Christophe Thibaut
+* Xavier Detant
+* Thomas Liennard
+* Gabriel Kaam
+* Frédéric Merizen
+
+#Rétrospective de la dernière session
 Scrabble en Haskell
 (meilleur mot)
 
@@ -20,7 +21,7 @@ Scrabble en Haskell
 - plasticité de Haskell: compréhensible et lisible (TDD et refactoring aide)
 - on n'est pas passé loin de finir le scrabble: un quart de plus et on le faisait. 
 
-Sujets
+#Sujets
 - Comparer 2 mains de poker, en Haskell, en Randori
 **********
 - Comparer 2 mains de poker, en Ruby, en Randori
@@ -30,7 +31,7 @@ Sujets
 - Bowling Score en assembleur 6502, kata
 ****************
 
-Objects Calisthenics
+pour info: Objects Calisthenics
 - un seul niveau d'indentation
 - un seul point par ligne
 - pas de type primitif non wrappé
