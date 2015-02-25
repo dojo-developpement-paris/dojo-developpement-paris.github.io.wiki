@@ -27,7 +27,6 @@ Scrabble en Haskell
 - Bowling Score, en Ruby, en Randori, Object Calisthenics
 - *Bowling Score en assembleur 6502, kata*
 
-
 pour info: Objects Calisthenics
 - un seul niveau d'indentation
 - un seul point par ligne
