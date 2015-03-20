@@ -6,6 +6,7 @@ Jeudi 26 Mars (au 1er Etage)
 * Tanguy Gauvrit
 * Michel Belleville
 * Christophe Thibaut
+* Olivier Galy
 
 ###Rétrospective de la dernière session
 Baobab en Elm
@@ -14,6 +15,7 @@ Baobab en Elm
 * permet d'obtenir un résultat visual rapidement, rare pour un langage fonctionnel
 
 ###Sujets
-* reprise du baobab en randori: amener le random 
+* **comparaison de main de poker ruby calisthenics - randori**
+* comparaison de main de poker haskell - randori
 
 ###Code produit
