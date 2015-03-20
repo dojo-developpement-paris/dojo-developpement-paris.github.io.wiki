@@ -2,6 +2,7 @@
 Jeudi 26 Mars (au 1er Etage)
 
 ###Etaient présent ce soir là: 
+* Loïc Girault
 * Tanguy Gauvrit
 * Michel Belleville
 * Christophe Thibaut
