@@ -1,5 +1,5 @@
 ###Prochain dojo:
-Jeudi 26 Mars (au 1er Etage) # FIXME
+Jeudi 2 Avril (au 5° Étage)
 
 ###Etaient présent ce soir là: 
 * Michel Belleville
