@@ -22,10 +22,14 @@ Mardi 7 Avril (au 5° Étage)
 * Le code de l'oracle est faux (il faut un sort avant la fonction)
 
 ###Sujets
-* Randori Poker Hand Calisthenics Ruby
-* Randori Poker Hand Haskell
-* Randori Nombre Romain vers Arabes et vice versa en ruby et TPP
-* Randori Fusion de deux tries (la structure de données) 
+* A Randori Poker Hand Calisthenics Ruby
+****
+* B Randori Poker Hand Haskell
+****
+* C Randori Nombre Romain vers Arabes et vice versa en ruby et TPP
+*********
+* D Randori Fusion de deux tries (la structure de données) en Haskell
+*******
 
 ###Code produit
 
