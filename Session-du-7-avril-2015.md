@@ -22,4 +22,4 @@ Mardi 7 Avril (au 5° Étage)
 * C: fizbuzz avec un monoïde (élément neutre + opération de composition) en haskell - Randori  
 
 ###Code produit
-73770cd5ce8d1c29392cfbebb2a2a537bfd4f418
+[73770cd5ce8d1c29392cfbebb2a2a537bfd4f418](https://github.com/dojo-developpement-paris/dojo-developpement-paris.github.io.git/tree/73770cd5ce8d1c29392cfbebb2a2a537bfd4f418)
