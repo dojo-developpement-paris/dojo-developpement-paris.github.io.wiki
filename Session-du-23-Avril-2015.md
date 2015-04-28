@@ -4,9 +4,7 @@ Mardi 28 Avril 2015
 ###Etaient présent ce soir là: 
 * Michel Belleville
 * Christophe Thibaut
-* Michèle Mann
-*
-* 
+* Michèle Mann 
 
 ###Rétrospective de la dernière session
 * Poker Hand Randori en Haskell
