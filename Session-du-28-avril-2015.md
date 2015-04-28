@@ -22,6 +22,6 @@ Mardi 28 Avril 2015
 ###Sujets
 * Évaluation de la meilleure main de scrabble Ruby en Randori
 * Calcul de score de tennis en F# en Randori
-* *Calcul de main de poker en Java 8 en Randori*
+* **Calcul de main de poker en Java 8 en Randori**
 
 ###Code produit
