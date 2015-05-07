@@ -22,6 +22,8 @@ Mardi 28 Avril 2015
 * Un très gros test pas très lisible (ordonner toutes les cartes ; il a permis de faire émerger le besoin de surcharger .equals => il aurait fallu surcharger .hashCode...)
 
 ###Sujets
-* 
+* Meilleur mot de scrabble en Ruby calisthenics - randori
+* OCR de digits à cristaux liquides en Java 8 calisthenics - randori
+* **OCR de digits à cristaux liquides en Ruby calisthenics - randori**
 
 ###Code produit
