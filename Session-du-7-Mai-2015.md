@@ -5,7 +5,6 @@ Mardi 28 Avril 2015
 * Michel Belleville
 * Xavier Detant
 * Huguette Étamé
-* 
 
 ###Rétrospective de la dernière session
 * Comparaison de main de poker en Java 8 en Randori
