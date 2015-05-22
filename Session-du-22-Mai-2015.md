@@ -27,7 +27,7 @@ Bank OCR en haskell.
 
 ### sujets proposés
 
-* A: étant donnée une somme et une liste de types de pièces: combien de combinaisons possibles pour constituer la somme, randori en haskell
+* A: **étant donnée une somme et une liste de types de pièces: combien de combinaisons possibles pour constituer la somme, randori en haskell**
 * B: bank ocr, randori haskell
 * C: calculateur en trois "passes": tokenize, parse, evaluate -- randori, haskell
 * D: bowling score, randori, haskell mais en essayant d'obtenir un langage "naturel"
