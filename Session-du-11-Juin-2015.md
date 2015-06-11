@@ -3,12 +3,12 @@
 
 ###Etaient présent ce soir là: 
 * Michel Belleville
-
 * Christophe Thibaut
+* Huguette Étamé
+
 * Xavier Détant
 * Patrick Giry
 * Stéphane Rolland
-* Huguette Étamé
 * ?
 * ?
 
