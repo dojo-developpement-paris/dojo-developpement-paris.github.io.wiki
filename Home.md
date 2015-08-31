@@ -1,6 +1,6 @@
-Le Dojo Développement de Paris est un lieu où des développeurs se retrouvent régulièrement pour travailler sur un défi de programmation pour s'amuser et pratiquer de façon délibérée afin d'améliorer leurs compétences.
+Le Dojo Développement de Paris est un lieu où des développeurs se retrouvent régulièrement pour travailler sur un défi de programmation, s'amuser et pratiquer de façon délibérée afin d'améliorer leurs compétences.
 
-Nous nous concentrons sur le développement en public, le plus souvent en partant de zéro, pendant une durée courte (1 h à 1 h 30). Nous utilisons des langages, des outils et des formats d'exercice variés. Nous considérons une séance d'exercice réussie quand elle se termine dans le temps imparti ET que le public repart capable de répéter l'exercice à la maison.
+Nous nous concentrons sur le développement en public, le plus souvent en partant de zéro, pendant une durée courte (1h à 1h30). Nous utilisons des langages, des outils et des formats d'exercice variés. Nous considérons une séance d'exercice réussie quand elle se termine dans le temps imparti ET que le public repart capable de répéter l'exercice à la maison.
 
 Les [[principes du dojo développement|Principes-du-Dojo-Développement]] vous aideront peut-être à comprendre ce que vise le [[dojo développement|Dojo-Développement]].
 
