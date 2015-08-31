@@ -11,7 +11,7 @@ Les [[principes du dojo développement|Principes-du-Dojo-Développement]] vous a
 # Caractéristiques
 
 * Environnement non compétitif, collaboratif, fun
-* Tous niveaux de compétence bienvenus
+* Tous niveaux de compétence bienvenus, **même débutants**
 * On peut expérimenter de nouvelles idées en sécurité
 
 
