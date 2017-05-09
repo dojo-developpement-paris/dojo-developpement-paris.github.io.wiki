@@ -1,3 +1,5 @@
+Attention, les sessions ne sont plus référencées dans le Wiki. Vous pouvez simplement les trouver dans le dépôt. Une branche par session.
+
 * [[Session du 5 mars 2015|Session-du-5-mars-2015]] Dictionnaire en haskell
 * [[Session du 26 février 2015|Session-du-26-février-2015]] Dictionnaire (trie) en scala
 * [[Session du 20 février 2015|Session-du-20-février-2015]] Bowling en assembleur 6502
