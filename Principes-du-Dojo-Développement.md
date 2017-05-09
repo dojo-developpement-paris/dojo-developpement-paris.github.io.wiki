@@ -32,4 +32,4 @@ Quelque chose vous paraît difficile ? Cherchez d'autres praticiens qui pourront
 
 # Maîtriser un sujet
 
-Si quelque chose vous paraît facile, expliquez-le à d'autres qui cela paraît difficile. Réexpliquez tant que cela leur paraît difficile.
+Si quelque chose vous paraît facile, expliquez-le à d'autres à qui cela paraît difficile. Réexpliquez tant que cela leur paraît difficile.
